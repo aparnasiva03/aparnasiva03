@@ -1,5 +1,5 @@
 ## Hi there, I'm Aparna Siva 👋
-- 🎓 Final Year B.Tech Computer Science Student
+- 🎓 B.Tech Computer Science and Engineering graduate
 - 🏫 Amrita School of Computing, Coimbatore
 - 💻 Full Stack Developer
 - 🚀 Passionate about building scalable web applications and solving real-world problems
